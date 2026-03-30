@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Brjwasi Light Theme */
+    --background: 1 0 0;
+    --foreground: 0.15 0.02 260;
+    --card: 1 0 0;
+    --card-foreground: 0.15 0.02 260;
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0.02 260;
+    --primary: 0.42 0.14 264;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.97 0.004 240;
+    --secondary-foreground: 0.15 0.02 260;
+    --muted: 0.97 0.004 240;
+    --muted-foreground: 0.5 0.02 240;
+    --accent: 0.67 0.18 46;
+    --accent-foreground: 1 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.9 0.004 240;
+    --input: 0.9 0.004 240;
+    --ring: 0.42 0.14 264;
+    --success: 0.67 0.17 155;
+    --warning: 0.7 0.17 48;
+    --chart-1: 0.42 0.14 264;
+    --chart-2: 0.67 0.18 46;
+    --chart-3: 0.67 0.17 155;
+    --chart-4: 0.82 0.17 82;
+    --chart-5: 0.645 0.246 16.439;
+    --sidebar: 0.97 0.004 240;
+    --sidebar-foreground: 0.15 0.02 260;
+    --sidebar-primary: 0.42 0.14 264;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.9 0.01 240;
+    --sidebar-accent-foreground: 0.15 0.02 260;
+    --sidebar-border: 0.88 0.006 240;
+    --sidebar-ring: 0.42 0.14 264;
+    /* Brjwasi Brand */
+    --shop-blue: 0.42 0.14 264;
+    --shop-blue-dark: 0.37 0.14 265;
+    --shop-orange: 0.67 0.18 46;
+    --shop-star: 0.82 0.17 82;
+    --shop-dark: 0.13 0.03 260;
+    --shop-gray: 0.97 0.004 240;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .text-success {
+    color: oklch(var(--success));
+  }
+  .text-warning {
+    color: oklch(var(--warning));
+  }
+  .bg-success {
+    background-color: oklch(var(--success));
+  }
+  .bg-warning {
+    background-color: oklch(var(--warning));
+  }
+  .border-success {
+    border-color: oklch(var(--success));
+  }
+  .border-warning {
+    border-color: oklch(var(--warning));
+  }
+  .scroll-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scroll-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
